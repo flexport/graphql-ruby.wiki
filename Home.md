@@ -1,3 +1,3 @@
 Welcome to the graphql-ruby wiki!
 
-Testing 123
+Testing 12345678!
